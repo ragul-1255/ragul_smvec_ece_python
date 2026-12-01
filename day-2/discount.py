@@ -1,0 +1,5 @@
+price=float(input("enter the price: "))
+qty=int(input("enter the quantity: "))
+dis=int(input("enter the discount: "))
+total=(price*qty)-((price*qty)*(dis/100))
+print(total)
